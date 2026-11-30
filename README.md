@@ -12,13 +12,16 @@
 
 ## 📌 Featured Projects
 
-- 🐧 **[Penguins Dataset — Sex Contribution Study](https://github.com/RAAP276/Penguins-Analysis)**  
+- 🐧 **[Penguins Dataset - Sex Contribution Study](https://github.com/RAAP276/Penguins-Analysis)**  
+
   A/B robustness study on whether sex improves species classification and body mass regression. Consistent gains across models on two disjoint training halves. Full LaTeX report.
 
-- 📈 **[Johnson & Johnson Earnings — Time Series Analysis](https://github.com/RAAP276/jj-earnings-ts)**
+- 📈 **[Johnson & Johnson Earnings - Time Series Analysis](https://github.com/RAAP276/jj-earnings-ts)**
+
   Reproducible analysis of the J&J quarterly earnings series (1960–1980). STL decomposition, stationarity diagnostics (ADF, KPSS, Ljung-Box), SARIMA and ETS models, and forecast validation via `forecast::tsCV`. R + Quarto, with `renv` and `testthat`.
 
-- 🌍 **[World Happiness Index — EDA and Regional Segmentation](https://github.com/RAAP276/World-Happiness-Analysis)**
+- 🌍 **[World Happiness Index - EDA and Regional Segmentation](https://github.com/RAAP276/World-Happiness-Analysis)**
+
   Exploratory analysis of global well-being indicators across countries and years. The project includes data cleaning, missing-value treatment, feature engineering, regional segmentation, and analysis of socioeconomic drivers of well-being.
 
 ## 🛠️ Tech Stack
